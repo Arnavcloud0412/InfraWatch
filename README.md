@@ -1,6 +1,6 @@
 # InfraWatch AI
 
-#### Video Demo: <URL HERE>
+#### Video Demo: https://youtu.be/6O6UgYFZWTA
 
 #### Description:
 
